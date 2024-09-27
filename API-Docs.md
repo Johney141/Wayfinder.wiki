@@ -119,7 +119,7 @@ All endpoints that require authentication for an organization and the current us
 * Require proper authorization: true
 * Request
   * Method: GET
-  * URL: /api/articles/:articleId
+  * URL: /api/articles/:orgId/:articleId
   * Body: none
 
 * Successful Response
