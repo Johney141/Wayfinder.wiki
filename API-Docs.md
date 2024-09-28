@@ -209,7 +209,7 @@ All endpoints that require authentication for an organization and the current us
 * Require proper authorization: true
 * Request
   * Method: PUT
-  * URL: /api/articles/:articleId
+  * URL: /api/articles/:orgId/:articleId
   * Body:     
     ```json
     {
@@ -262,7 +262,7 @@ All endpoints that require authentication for an organization and the current us
 * Require proper authorization: true
 * Request
   * Method: DELETE
-  * URL: /api/articles/:articleId
+  * URL: /api/articles/:orgId/:articleId
   * Body: none
 * Successful Response
   * Status Code: 200
@@ -287,6 +287,47 @@ All endpoints that require authentication for an organization and the current us
 	    }
 		   ```
 ## Comments 
+### Createa Comment 
+* Require proper authorization: true
+* Request
+  * Method: PUT
+  * URL: /api/comments/:orgId/:articleId
+  * Body:     
+    ```json
+    {
+		"comment": "This is an new comment"
+    }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+		"id": 1,
+		"comment": "This is an new comment",
+		"userId": 1,
+		"articleId", 1
+		"createdAt": "2021-11-19 20:39:36",
+		"updatedAt": "2021-11-20 10:06:40"
+    }
+    ```
+* Body Validation Errors
+	* Status Code: 400
+	* Headers: 
+		* * Content-Type: application/json
+	* Body: 
+	```json
+	{
+		"message: "Bad Request",
+		"errors"  {
+			"comment": "Comment is required" 
+			}
+	}
+	```
+
 ### Update a Comment 
 * Require proper authorization: true
 * Request
