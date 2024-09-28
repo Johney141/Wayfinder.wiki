@@ -287,7 +287,7 @@ All endpoints that require authentication for an organization and the current us
 	    }
 		   ```
 ## Comments 
-### Createa Comment 
+### Create a Comment 
 * Require proper authorization: true
 * Request
   * Method: PUT
