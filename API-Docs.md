@@ -379,7 +379,7 @@ All endpoints that require authentication for an organization and the current us
       "message": "Comment couldn't be found"
     }
     ```
-### Delete  a Article 
+### Delete  a Comment
 * Require proper authorization: true
 * Request
   * Method: DELETE
@@ -396,7 +396,7 @@ All endpoints that require authentication for an organization and the current us
       "message": "Successfully deleted"
     }
     ```
- * Error response: Couldn't find a Article with the specified id
+ * Error response: Couldn't find a Comment with the specified id
 	  * Status Code: 404
 	  * Headers:
 	    * Content-Type: application/json
@@ -407,3 +407,80 @@ All endpoints that require authentication for an organization and the current us
 	      "message": "Comment couldn't be found"
 	    }
 		   ```
+## Bookmarks
+### Get the current User's Bookmarks
+* Require proper authorization: true
+* Request
+  * Method: GET
+  * URL: /api/bookmarks/:orgId/current
+  * Body: none 
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    
+	 "Bookmarks": [
+		 {
+			"id": 1,
+			"userId": 1,
+			"Article": {
+				"id": 1,
+				"title": "Example Title"
+			}
+			"createdAt": "2021-11-19 20:39:36",
+			"updatedAt": "2021-11-20 10:06:40"
+	    },
+	    
+	]
+    ```
+### Create a new bookmark
+* Require proper authorization: true
+* Request
+  * Method: POST
+  * URL: /api/bookmarks/:orgId/:articleId
+  * Body: none 
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+	{
+		"id": 1,
+		"userId": 1,
+		"Article": {
+			"id": 1,
+			"title": "Example Title"
+		}
+		"createdAt": "2021-11-19 20:39:36",
+		"updatedAt": "2021-11-20 10:06:40"
+    }
+    ```
+### Delete a bookmark
+* Require proper authorization: true
+* Request
+  * Method: DELETE
+  * URL: /api/bookmarks/:orgId/:articleId
+  * Body: none 
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+	    "message": "Successfully Deleted",
+		"Article": {
+			"id": 1,
+			"userId": 1,
+			"articleId": 1,
+			"createdAt": "2021-11-19 20:39:36",
+			"updatedAt": "2021-11-20 10:06:40"
+	    }
+    }
+    ```
