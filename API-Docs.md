@@ -443,7 +443,7 @@ All endpoints that require authentication for an organization and the current us
   * URL: /api/bookmarks/:orgId/:articleId
   * Body: none 
 * Successful Response
-  * Status Code: 200
+  * Status Code: 201
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -464,7 +464,7 @@ All endpoints that require authentication for an organization and the current us
 * Require proper authorization: true
 * Request
   * Method: DELETE
-  * URL: /api/bookmarks/:orgId/:articleId
+  * URL: /api/bookmarks/:orgId/:bookmarkId
   * Body: none 
 * Successful Response
   * Status Code: 200
