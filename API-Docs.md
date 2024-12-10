@@ -1,7 +1,8 @@
 # API Docs
 ## Schema
 
-![Wayfinder](https://github.com/user-attachments/assets/5c233cea-58d5-456a-b57b-4c108fcc7e47)
+![Wayfinder (1)](https://github.com/user-attachments/assets/250b2b32-21b2-4a57-b8a8-d0af166971ba)
+
 
 ## User Authentication/Authorization
 ### Authorization 
